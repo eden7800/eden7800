@@ -21,3 +21,4 @@
            /> </div> 
     </div>
     
+[![리아 Status](https://dishost.kr/api/badge/bot/cmvl82qfc008cxf7qrke3okez)](https://dishost.kr)
